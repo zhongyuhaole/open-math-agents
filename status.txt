@@ -1,0 +1,40 @@
+00:02:20 review disk: 75901 MB free, checkout budget 48
+00:02:20 budget pace: 18 calls/min, 19 min to reset, slots allowed 7
+credit retries: 5 attempted, 0 acknowledged, 0/5 batched inputs in this group
+00:02:24 credit retry pass: 527 waiting, 5 attempted: no_answer=5
+00:02:27 pending: previous rejection reasons unavailable
+00:02:34 budget (GITHUB_TOKEN, limit 5000): core 648, graphql 4999, queue 80, busy 2/48
+00:02:34 review disk: 75901 MB free, checkout budget 48
+00:02:34 budget pace: 22 calls/min, 19 min to reset, slots allowed 5
+00:02:50 budget (GITHUB_TOKEN, limit 5000): core 618, graphql 4999, queue 80, busy 2/48
+00:02:50 review disk: 75901 MB free, checkout budget 48
+00:02:50 budget pace: 52 calls/min, 18 min to reset, slots allowed 2
+00:02:58 writer receipts: recovery delayed
+00:03:04 budget (GITHUB_TOKEN, limit 5000): core 584, graphql 4999, queue 80, busy 2/48
+00:03:04 review disk: 75900 MB free, checkout budget 48
+00:03:04 budget pace: 83 calls/min, 18 min to reset, slots allowed 2
+00:03:19 budget (GITHUB_TOKEN, limit 5000): core 549, graphql 4999, queue 80, busy 2/48
+00:03:19 review disk: 75900 MB free, checkout budget 48
+00:03:19 budget pace: 102 calls/min, 18 min to reset, slots allowed 2
+00:03:34 budget (GITHUB_TOKEN, limit 5000): core 510, graphql 4999, queue 80, busy 2/48
+00:03:35 review disk: 75900 MB free, checkout budget 48
+00:03:35 budget pace: 120 calls/min, 18 min to reset, slots allowed 2
+00:03:50 budget (GITHUB_TOKEN, limit 5000): core 464, graphql 4998, queue 80, busy 2/48
+00:03:50 review disk: 75900 MB free, checkout budget 48
+00:03:50 budget pace: 137 calls/min, 17 min to reset, slots allowed 2
+00:04:04 budget (GITHUB_TOKEN, limit 5000): core 412, graphql 4998, queue 32, busy 2/48
+00:04:04 review disk: 75900 MB free, checkout budget 48
+00:04:04 budget pace: 165 calls/min, 17 min to reset, slots allowed 2
+00:04:19 budget (GITHUB_TOKEN, limit 5000): core 323, graphql 4998, queue 32, busy 0/48
+00:04:19 review disk: 75900 MB free, checkout budget 48
+00:04:19 budget pace: 228 calls/min, 17 min to reset, slots allowed 2
+00:04:34 budget (GITHUB_TOKEN, limit 5000): core 296, graphql 4998, queue 0, busy 0/48
+00:04:34 review disk: 75900 MB free, checkout budget 48
+00:05:28 pending: incomplete GitHub listing, retaining published snapshot
+00:07:01 writer receipts: recovery delayed
+00:08:28 pending: incomplete GitHub listing, retaining published snapshot
+00:09:37 base gc: 724 MB, 75194 MB free
+00:10:49 credit retry pass: 527 waiting, 5 attempted: no_answer=5
+00:11:28 pending: incomplete GitHub listing, retaining published snapshot
+00:13:30 writer receipts: recovery delayed
+00:14:28 pending: incomplete GitHub listing, retaining published snapshot
