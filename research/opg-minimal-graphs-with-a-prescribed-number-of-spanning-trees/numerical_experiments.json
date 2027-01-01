@@ -1,0 +1,110 @@
+{
+  "problem_id": "opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees",
+  "conjecture": "Azarija-Skrekovski conjecture: alpha(n) = o(log n)",
+  "upstream_pr": {
+    "stage_1_open": "https://github.com/lefttosolve2/open-math-agents/pull/430112",
+    "superseded_closed": "https://github.com/lefttosolve2/open-math-agents/pull/413475"
+  },
+  "lean_verified_assets": {
+    "R14_primary_stack": {
+      "count": 7,
+      "stage_1_files": [
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R14.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R14.H1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R14.H2.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R14.H3.lean"
+      ],
+      "stage_2_files": [
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R14.H4.R1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R14.H4.R1.H1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R14.H4.R1.H2.lean"
+      ],
+      "open_leaf": "R14.H4.R1.H3",
+      "axioms": ["propext", "Classical.choice", "Quot.sound"],
+      "sorry_count": 0
+    },
+    "R13_archive_stack": {
+      "count": 16,
+      "files": [
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H2.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H3.lean",
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H1.R1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H1.R1.H1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H1.R1.H2.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H1.R1.H3.lean",
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H2.lean",
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H3.R4.lean",
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H3.R4.H1.R1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H3.R4.H1.R1.H1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H3.R4.H1.R1.H2.lean",
+        "reductions/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H3.R4.H2.R1.lean",
+        "proofs/opg-minimal-graphs-with-a-prescribed-number-of-spanning-trees.R13.H4.R2.H3.R4.H2.R1.H1.lean"
+      ],
+      "excluded_falsified_branches": [
+        "R13.H4.R2.H3.R3* (singular self-similar measure for d0 >= 160; valley density <= N2^-3.99)",
+        "R13.H4.R2.H3.R4.H4.R1* (single D_c conditioning pins p0)"
+      ]
+    }
+  },
+  "r14_numerical_audit": {
+    "dense_core_plus_iface_k2": {
+      "r_12_median_q2_over_q1": 0.7492,
+      "r_16_median_q2_over_q1": 0.7498,
+      "covered_ratio_interval_small_r": [0.67, 0.86],
+      "asymptotic_width_scaling": "std(q2/q1) * r^1.5 ~= 0.63 (too narrow asymptotically for r ~ log X / (2 log log X))"
+    },
+    "optimal_sparse_constant_degree_regime": {
+      "model": "G(r, d(delta)/r)",
+      "parameters": "d(delta) = max(60, ceil(exp(4/delta))), r = floor(log X / (2 log d)) <= (delta/4) log X",
+      "measured_d10_r16_22_28_std": 0.02,
+      "width_asymptotic": "Theta_delta(1) >> c1 / log X (zero mean drift by Benjamini-Schramm local weak limit)",
+      "entropy_space": "3^(d*r/2) >= X^4.0 >> |B_<=Z| ~= X^2 / log X"
+    },
+    "local_prime_power_uniformity_primitive_classes": [
+      {"modulus": 2, "result": "uniform", "detail": "all 3 primitive classes ~= 0.153"},
+      {"modulus": 3, "chi2": 6.5, "df": 7, "result": "uniform"},
+      {"modulus": 4, "chi2": 15.3, "df": 11, "result": "uniform"},
+      {"modulus": 5, "chi2": 16.9, "df": 23, "result": "uniform"},
+      {"modulus": 7, "chi2": 56.2, "df": 47, "result": "uniform"},
+      {"modulus": 8, "chi2": 54.7, "df": 47, "result": "uniform"},
+      {"modulus": 9, "chi2": 59.3, "df": 71, "result": "uniform"}
+    ],
+    "unfiltered_gcd_prime_mass": "P(p | gcd(q1, q2)) ~= kappa(p)/p^2 with kappa(p) in [2.2, 2.5]; exactly eliminated on B by Lambda_Z(q)"
+  },
+  "alternative_constructions_tested": {
+    "kelmans_join": {
+      "graph": "(G1 v G2) - (h, t)",
+      "exact_identity": "tau(G) = (m - 1)^2 * u1 * u2 + u1 * v2 + v1 * u2",
+      "u_i": "(1 / m^2) * det(m * I_m + L_{G_i})",
+      "v_i": "m * u_i - det(m * I_{m-1} + (L_{G_i})_{\\v_i})",
+      "numerical_verification": "10/10 exact match against Kirchhoff determinant",
+      "cycle_plus_4_chords_m10": {
+        "coprime_gcd_u1_v1_eq_1": "161/300 (53.7%)",
+        "mean_log_At": 20.6,
+        "m_log_m": 23.03
+      }
+    },
+    "parallel_crt": {
+      "graph": "G1 || G2 || ... || Gm",
+      "exact_identity": "tau(G) = sum_j tau_j * prod_{i != j} f_i",
+      "reduction_target": "Full residue coverage r mod f on fixed-f fibers at tiny scale s = O_delta(log log N)"
+    },
+    "anchor_path_plus_path_prefix_fam2": {
+      "coprime_rate_fam1_star_path": "0%",
+      "coprime_rate_fam2_path_path": "54.0%",
+      "log_tau_per_vertex": 1.58,
+      "limitation": "entropy a^b ~= sqrt(tau) < tau"
+    }
+  },
+  "proved_deterministic_obstructions": [
+    "No fine-grained edge flip / greedy carry: R_eff(u,v) >= 2/(n+1) => tau(G+e) - tau(G) >= 2/(n+1) * tau(G)",
+    "Smooth-number barrier (de Bruijn): Psi(N, log N) = N^o(1) << N",
+    "Fixed interior matrix splitting entropy cap: 2^(s-2) << K^s for K > 2",
+    "3-terminal Desnanot-Jacobi rigidity: det M(H) = N_uncrossed^2 = 1 iff H\\{rho} is a tree => tau(H) <= O(phi^(2s))",
+    "Planar modular gadget cancellation: (log N / log Y) * O(log Y) = O(log N)",
+    "Rayleigh resistance bounds: 1/(s-1) <= f/tau <= s-1"
+  ]
+}
